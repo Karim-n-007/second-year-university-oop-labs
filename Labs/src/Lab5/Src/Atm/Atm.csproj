@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="../Application/Atm.Application/Atm.Application.csproj" />
+        <ProjectReference Include="../Infrastructure/Atm.Infrastructure.Persistence/Atm.Infrastructure.Persistence.csproj" />
+        <ProjectReference Include="../Presentation/Atm.Presentation.Https/Atm.Presentation.Https.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Swashbuckle.AspNetCore" />
+    </ItemGroup>
+
+</Project>
